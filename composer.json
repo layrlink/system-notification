@@ -1,0 +1,61 @@
+{
+    "name": "layrlink/system-notification",
+    "description": "Send native system notifications across Ubuntu/Linux, macOS, Windows, and Mobile from Laravel with a single API.",
+    "keywords": [
+        "laravel",
+        "notification",
+        "system-notifier",
+        "ubuntu",
+        "linux",
+        "macos",
+        "windows",
+        "mobile",
+        "push-notification"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "godwin-vimal"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/notifications": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "symfony/process": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Layrlink\\LaravelUbuntuNotifier\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Layrlink\\LaravelUbuntuNotifier\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Layrlink\\LaravelUbuntuNotifier\\SystemNotifierServiceProvider"
+            ],
+            "aliases": {
+                "SystemNotifier": "Layrlink\\LaravelUbuntuNotifier\\Facades\\SystemNotifier"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
