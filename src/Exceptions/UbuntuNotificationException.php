@@ -1,6 +1,6 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Exceptions;
+namespace Layrlink\SystemNotifier\Exceptions;
 
 use RuntimeException;
 

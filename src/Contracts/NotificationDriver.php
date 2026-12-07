@@ -1,8 +1,8 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Contracts;
+namespace Layrlink\SystemNotifier\Contracts;
 
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 interface NotificationDriver
 {

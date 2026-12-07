@@ -1,7 +1,7 @@
 <?php
 
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier;
 
 if (! function_exists('sendNativeNotification')) {
     /**

@@ -1,10 +1,10 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Channels;
+namespace Layrlink\SystemNotifier\Channels;
 
 use Illuminate\Notifications\Notification;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier;
 
 class SystemChannel
 {

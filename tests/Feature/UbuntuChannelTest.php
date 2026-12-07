@@ -1,13 +1,13 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests\Feature;
+namespace Layrlink\SystemNotifier\Tests\Feature;
 
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Notifications\Notification;
 use Illuminate\Support\Facades\Notification as NotificationFacade;
-use Layrlink\LaravelUbuntuNotifier\Facades\UbuntuNotifier;
-use Layrlink\LaravelUbuntuNotifier\Tests\TestCase;
-use Layrlink\LaravelUbuntuNotifier\UbuntuMessage;
+use Layrlink\SystemNotifier\Facades\UbuntuNotifier;
+use Layrlink\SystemNotifier\Tests\TestCase;
+use Layrlink\SystemNotifier\UbuntuMessage;
 
 class UbuntuChannelTest extends TestCase
 {

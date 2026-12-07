@@ -1,10 +1,10 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests\Feature;
+namespace Layrlink\SystemNotifier\Tests\Feature;
 
-use Layrlink\LaravelUbuntuNotifier\Facades\SystemNotifier;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\Tests\TestCase;
+use Layrlink\SystemNotifier\Facades\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Tests\TestCase;
 
 class NotifyCommandTest extends TestCase
 {

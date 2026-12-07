@@ -1,12 +1,12 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests\Unit;
+namespace Layrlink\SystemNotifier\Tests\Unit;
 
-use Layrlink\LaravelUbuntuNotifier\Drivers\MacOsDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\MobileDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\WindowsDriver;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier;
+use Layrlink\SystemNotifier\Drivers\MacOsDriver;
+use Layrlink\SystemNotifier\Drivers\MobileDriver;
+use Layrlink\SystemNotifier\Drivers\WindowsDriver;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier;
 use PHPUnit\Framework\TestCase;
 
 class MultiOsDriversTest extends TestCase

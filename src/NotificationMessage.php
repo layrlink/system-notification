@@ -1,8 +1,8 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
-use Layrlink\LaravelUbuntuNotifier\Exceptions\UbuntuNotificationException;
+use Layrlink\SystemNotifier\Exceptions\UbuntuNotificationException;
 
 class NotificationMessage
 {

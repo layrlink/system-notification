@@ -1,11 +1,11 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Drivers;
+namespace Layrlink\SystemNotifier\Drivers;
 
 use Closure;
-use Layrlink\LaravelUbuntuNotifier\Contracts\NotificationDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\Concerns\RunsProcess;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Contracts\NotificationDriver;
+use Layrlink\SystemNotifier\Drivers\Concerns\RunsProcess;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 class MacOsDriver implements NotificationDriver
 {

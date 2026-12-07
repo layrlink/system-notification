@@ -1,15 +1,15 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
 use Closure;
 use InvalidArgumentException;
-use Layrlink\LaravelUbuntuNotifier\Contracts\NotificationDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\LinuxDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\MacOsDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\MobileDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\NullDriver;
-use Layrlink\LaravelUbuntuNotifier\Drivers\WindowsDriver;
+use Layrlink\SystemNotifier\Contracts\NotificationDriver;
+use Layrlink\SystemNotifier\Drivers\LinuxDriver;
+use Layrlink\SystemNotifier\Drivers\MacOsDriver;
+use Layrlink\SystemNotifier\Drivers\MobileDriver;
+use Layrlink\SystemNotifier\Drivers\NullDriver;
+use Layrlink\SystemNotifier\Drivers\WindowsDriver;
 
 class SystemNotifier
 {

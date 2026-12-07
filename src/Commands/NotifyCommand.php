@@ -1,10 +1,10 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Commands;
+namespace Layrlink\SystemNotifier\Commands;
 
 use Illuminate\Console\Command;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier;
 
 class NotifyCommand extends Command
 {

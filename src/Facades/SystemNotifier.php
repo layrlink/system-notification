@@ -1,13 +1,13 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Facades;
+namespace Layrlink\SystemNotifier\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use Layrlink\LaravelUbuntuNotifier\Contracts\NotificationDriver;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier as SystemNotifierService;
-use Layrlink\LaravelUbuntuNotifier\Testing\SystemNotifierFake;
-use Layrlink\LaravelUbuntuNotifier\UbuntuNotifier;
+use Layrlink\SystemNotifier\Contracts\NotificationDriver;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier as SystemNotifierService;
+use Layrlink\SystemNotifier\Testing\SystemNotifierFake;
+use Layrlink\SystemNotifier\UbuntuNotifier;
 
 /**
  * @method static bool sendNativeNotification(NotificationMessage|string $message, ?string $image = null, array<string, mixed> $options = [])
@@ -20,7 +20,7 @@ use Layrlink\LaravelUbuntuNotifier\UbuntuNotifier;
  * @method static string resolveDriverName(?string $name = null)
  * @method static ?string lastOutput()
  *
- * @see \Layrlink\LaravelUbuntuNotifier\SystemNotifier
+ * @see \Layrlink\SystemNotifier\SystemNotifier
  */
 class SystemNotifier extends Facade
 {

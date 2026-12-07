@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests\Feature;
+namespace Layrlink\SystemNotifier\Tests\Feature;
 
-use Layrlink\LaravelUbuntuNotifier\Facades\UbuntuNotifier;
-use Layrlink\LaravelUbuntuNotifier\Tests\TestCase;
+use Layrlink\SystemNotifier\Facades\UbuntuNotifier;
+use Layrlink\SystemNotifier\Tests\TestCase;
 
 class UbuntuNotifierFakeTest extends TestCase
 {

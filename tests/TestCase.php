@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests;
+namespace Layrlink\SystemNotifier\Tests;
 
-use Layrlink\LaravelUbuntuNotifier\Facades\UbuntuNotifier;
-use Layrlink\LaravelUbuntuNotifier\UbuntuNotifierServiceProvider;
+use Layrlink\SystemNotifier\Facades\UbuntuNotifier;
+use Layrlink\SystemNotifier\UbuntuNotifierServiceProvider;
 use Orchestra\Testbench\TestCase as Orchestra;
 
 abstract class TestCase extends Orchestra

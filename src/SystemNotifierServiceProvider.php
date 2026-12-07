@@ -1,13 +1,13 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
 use Illuminate\Notifications\ChannelManager;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\ServiceProvider;
-use Layrlink\LaravelUbuntuNotifier\Channels\SystemChannel;
-use Layrlink\LaravelUbuntuNotifier\Channels\UbuntuChannel;
-use Layrlink\LaravelUbuntuNotifier\Commands\NotifyCommand;
+use Layrlink\SystemNotifier\Channels\SystemChannel;
+use Layrlink\SystemNotifier\Channels\UbuntuChannel;
+use Layrlink\SystemNotifier\Commands\NotifyCommand;
 
 class SystemNotifierServiceProvider extends ServiceProvider
 {

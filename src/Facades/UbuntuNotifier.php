@@ -1,12 +1,12 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Facades;
+namespace Layrlink\SystemNotifier\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier as SystemNotifierService;
-use Layrlink\LaravelUbuntuNotifier\Testing\UbuntuNotifierFake;
-use Layrlink\LaravelUbuntuNotifier\UbuntuNotifier as UbuntuNotifierService;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier as SystemNotifierService;
+use Layrlink\SystemNotifier\Testing\UbuntuNotifierFake;
+use Layrlink\SystemNotifier\UbuntuNotifier as UbuntuNotifierService;
 
 /**
  * @method static bool sendNativeNotification(NotificationMessage|string $message, ?string $image = null, array<string, mixed> $options = [])
@@ -17,7 +17,7 @@ use Layrlink\LaravelUbuntuNotifier\UbuntuNotifier as UbuntuNotifierService;
  * @method static bool error(string $title, string $body = '', array<string, mixed> $options = [])
  * @method static ?string lastOutput()
  *
- * @see \Layrlink\LaravelUbuntuNotifier\UbuntuNotifier
+ * @see \Layrlink\SystemNotifier\UbuntuNotifier
  */
 class UbuntuNotifier extends Facade
 {

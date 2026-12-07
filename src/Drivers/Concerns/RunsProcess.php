@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Drivers\Concerns;
+namespace Layrlink\SystemNotifier\Drivers\Concerns;
 
 use Closure;
-use Layrlink\LaravelUbuntuNotifier\Exceptions\UbuntuNotificationException;
+use Layrlink\SystemNotifier\Exceptions\UbuntuNotificationException;
 use Symfony\Component\Process\Process;
 use Throwable;
 

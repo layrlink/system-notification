@@ -1,6 +1,6 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
 /**
  * Alias of NotificationMessage for backwards compatibility with Ubuntu-specific usage.

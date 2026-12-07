@@ -1,11 +1,11 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Drivers;
+namespace Layrlink\SystemNotifier\Drivers;
 
 use Closure;
-use Layrlink\LaravelUbuntuNotifier\Contracts\NotificationDriver;
-use Layrlink\LaravelUbuntuNotifier\Exceptions\UbuntuNotificationException;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Contracts\NotificationDriver;
+use Layrlink\SystemNotifier\Exceptions\UbuntuNotificationException;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 class MobileDriver implements NotificationDriver
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Testing;
+namespace Layrlink\SystemNotifier\Testing;
 
 use Closure;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
-use Layrlink\LaravelUbuntuNotifier\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\SystemNotifier;
 use PHPUnit\Framework\Assert;
 
 class SystemNotifierFake extends SystemNotifier

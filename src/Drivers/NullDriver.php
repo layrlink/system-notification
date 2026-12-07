@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Drivers;
+namespace Layrlink\SystemNotifier\Drivers;
 
-use Layrlink\LaravelUbuntuNotifier\Contracts\NotificationDriver;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Contracts\NotificationDriver;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 class NullDriver implements NotificationDriver
 {

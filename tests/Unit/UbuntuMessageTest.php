@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Tests\Unit;
+namespace Layrlink\SystemNotifier\Tests\Unit;
 
-use Layrlink\LaravelUbuntuNotifier\Exceptions\UbuntuNotificationException;
-use Layrlink\LaravelUbuntuNotifier\UbuntuMessage;
+use Layrlink\SystemNotifier\Exceptions\UbuntuNotificationException;
+use Layrlink\SystemNotifier\UbuntuMessage;
 use PHPUnit\Framework\TestCase;
 
 class UbuntuMessageTest extends TestCase

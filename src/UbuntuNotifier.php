@@ -1,9 +1,9 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
 use Closure;
-use Layrlink\LaravelUbuntuNotifier\Drivers\LinuxDriver;
+use Layrlink\SystemNotifier\Drivers\LinuxDriver;
 
 class UbuntuNotifier extends SystemNotifier
 {

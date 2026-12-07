@@ -32,7 +32,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Layrlink\\LaravelUbuntuNotifier\\": "src/"
+            "Layrlink\\SystemNotifier\\": "src/"
         },
         "files": [
             "src/helpers.php"
@@ -40,16 +40,16 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Layrlink\\LaravelUbuntuNotifier\\Tests\\": "tests/"
+            "Layrlink\\SystemNotifier\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Layrlink\\LaravelUbuntuNotifier\\SystemNotifierServiceProvider"
+                "Layrlink\\SystemNotifier\\SystemNotifierServiceProvider"
             ],
             "aliases": {
-                "SystemNotifier": "Layrlink\\LaravelUbuntuNotifier\\Facades\\SystemNotifier"
+                "SystemNotifier": "Layrlink\\SystemNotifier\\Facades\\SystemNotifier"
             }
         }
     },

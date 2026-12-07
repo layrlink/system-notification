@@ -1,6 +1,6 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier;
+namespace Layrlink\SystemNotifier;
 
 class UbuntuNotifierServiceProvider extends SystemNotifierServiceProvider
 {

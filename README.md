@@ -75,7 +75,7 @@ sendNativeNotification('Order #1024', '/path/to/product.png', [
 ### 2. Using the `SystemNotifier` Facade
 
 ```php
-use Layrlink\LaravelUbuntuNotifier\Facades\SystemNotifier;
+use Layrlink\SystemNotifier\Facades\SystemNotifier;
 
 SystemNotifier::sendNativeNotification('Build Passed', '/path/to/badge.png');
 
@@ -98,8 +98,8 @@ SystemNotifier::sendNativeNotification('New Alert', 'https://example.com/icon.pn
 Build rich notifications with images, sounds, progress bars, in-place replacement, and interactive action buttons:
 
 ```php
-use Layrlink\LaravelUbuntuNotifier\Facades\SystemNotifier;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Facades\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 $message = NotificationMessage::create('Downloading Backup')
     ->body('50% complete')
@@ -128,7 +128,7 @@ Use `'system'` (or `'ubuntu'`) in any Laravel `Notification` class:
 
 ```php
 use Illuminate\Notifications\Notification;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 class BackupCompleted extends Notification
 {
@@ -166,8 +166,8 @@ composer test
 In your Laravel application's PHPUnit or Pest tests, use `SystemNotifier::fake()` to prevent real OS popups or HTTP requests and assert notifications were sent:
 
 ```php
-use Layrlink\LaravelUbuntuNotifier\Facades\SystemNotifier;
-use Layrlink\LaravelUbuntuNotifier\NotificationMessage;
+use Layrlink\SystemNotifier\Facades\SystemNotifier;
+use Layrlink\SystemNotifier\NotificationMessage;
 
 public function test_it_sends_native_notification(): void
 {

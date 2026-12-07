@@ -1,6 +1,6 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Channels;
+namespace Layrlink\SystemNotifier\Channels;
 
 class UbuntuChannel extends SystemChannel
 {

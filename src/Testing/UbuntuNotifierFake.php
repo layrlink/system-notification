@@ -1,6 +1,6 @@
 <?php
 
-namespace Layrlink\LaravelUbuntuNotifier\Testing;
+namespace Layrlink\SystemNotifier\Testing;
 
 class UbuntuNotifierFake extends SystemNotifierFake
 {
