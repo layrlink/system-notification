@@ -19,8 +19,8 @@ When `SYSTEM_NOTIFIER_DRIVER=auto` (default), the host OS is detected automatica
 
 ## Requirements
 
-- PHP `^8.4`
-- Laravel `11.x` or `12.x`
+- PHP `^8.2`
+- Laravel `10.x`, `11.x`, `12.x`, or `13.x`
 
 ## Installation
 
